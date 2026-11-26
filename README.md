@@ -1,4 +1,4 @@
-# syln-cn
+# 辽沈热线
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-syln-cn appears to be a Chinese media site titled "辽沈热线 – 凝聚华夏智慧 传承中国文化 弘扬民族精神 守护百姓福祉". The website hosts articles, videos, and cultural content focusing on Liaoning province, including food, travel, and local traditions. It features blog posts, multimedia galleries, and community contributions, reflecting regional heritage and contemporary lifestyle topics. No clear evidence of a commercial API offering or corporate entity was found on the site.
+Syln.cn appears to be a Chinese-language blog and media portal focusing on regional culture, food, travel, and community stories from Liaoning province. The site features articles, videos, and user‑generated content about local cuisine, tourism spots, cultural heritage, and everyday life, aiming to preserve and promote Chinese cultural values and serve the local populace.
 
-**Areas:** Company
+**Areas:** Media · Blog · Chinese · Culture · Liaoning
 
-## syln-cn on APIs.io
+## 辽沈热线 on APIs.io
 
-Everything profiled for syln-cn is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/syln-cn/](https://apis.io/providers/syln-cn/)** — or go straight to one of the APIs or properties below.
+Everything profiled for 辽沈热线 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/syln-cn/](https://apis.io/providers/syln-cn/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [syln-cn Domain Security](https://apis.io/security/syln-cn/syln-cn-domain-security/)
+- [辽沈热线 Domain Security](https://apis.io/security/syln-cn/syln-cn-domain-security/)
 
 ## Where to find this API
 
@@ -90,18 +90,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 2.4** — minimal · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 3.4** — minimal · rubric 0.27.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 46.4 |
+| Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 3.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -127,11 +127,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/syln-cn/](https://apis.io/providers/syln-cn/).
 
@@ -139,7 +136,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for syln-cn: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for 辽沈热线: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
